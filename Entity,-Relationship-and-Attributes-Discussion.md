@@ -11,6 +11,8 @@ Next steps
 [All team members to attend the next meeting on Sunday at 3:30 PM for 2-3 hours.](https://us02tasks.zoom.us/?meetingId=qsioiqkETai8Yoh8uQ3P%2FQ%3D%3D&stepId=1ffd4b83-aacc-11f0-ab74-82bec6c1612f)
 [All team members to meet in person next Monday or Tuesday to finalize the ER diagram.](https://us02tasks.zoom.us/?meetingId=qsioiqkETai8Yoh8uQ3P%2FQ%3D%3D&stepId=1ffd4e17-aacc-11f0-9635-82bec6c1612f)
 [All team members to prepare for submission by Wednesday/Thursday of next week.](https://us02tasks.zoom.us/?meetingId=qsioiqkETai8Yoh8uQ3P%2FQ%3D%3D&stepId=1ffd50ac-aacc-11f0-a76d-82bec6c1612f)
+
+
 Summary
 Auction Website Database Planning Meeting
 The team discussed their auction website project, focusing on database design and task allocation. They agreed to create an ER diagram and decided on key database elements like users and auction items. Caroline proposed a plan to meet in person next week, with potential follow-up meetings on Saturday and Sunday. The team agreed to use an AI companion to take meeting notes and share them after the call. They also discussed the need to determine specific auction categories and data requirements, though they left this for future discussion.
